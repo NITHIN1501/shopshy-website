@@ -1,0 +1,23 @@
+
+.image{
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.image img{
+    height: 500px;
+    width: 400px;
+    margin-top: 5%;
+    margin-left: 2%;
+}
+.bds{
+ color:black;
+    background-color: yellow;
+     width: 30%;
+}
+.text{
+   margin-top: -30%;
+   
+  
+}

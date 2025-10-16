@@ -1,0 +1,21 @@
+.data{
+  justify-content: center;
+  margin-top: 30px;
+  margin-left: 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+}
+.images img {
+  height: 200px;
+  flex-direction: column;
+}
+.text{
+  font-size: 20px;
+  margin-left: 40%;
+  padding: 5px;
+  border-radius: 5px;
+}
+form{
+  margin-top: -1px;
+}

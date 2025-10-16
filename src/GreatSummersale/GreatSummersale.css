@@ -1,0 +1,39 @@
+.offer{
+    width: 100%;
+    display: flex;
+    
+   
+}
+.offer img{
+    margin: 10px;
+}
+.buttons{
+margin: 3px;
+color: black;
+background-color: white;
+border: 2px solid black;
+width:19%;
+height: 50px;
+cursor: pointer;
+
+}
+.buttons:hover{
+    background-color: black;
+    color: white;
+    transition: 0.5s;
+}
+.mobiles{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    padding: 20px;
+    gap: 1%;
+    
+}
+.mobiles img{
+    width: 100%;
+    height: 400px;
+    border: 2px solid black;
+   margin: 0px;
+}
+
